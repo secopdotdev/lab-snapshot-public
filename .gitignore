@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.uv/
+dist/
+build/
+
+# Tooling caches
+.ruff_cache/
+.pytest_cache/
+.mypy_cache/
+.pyright/
+.coverage
+
+# Secrets / local config — never commit
+.env
+.env.*
+!.env.example
+
+# vCenter CA bundle (local, host-specific — do not commit)
+*.pem
+certs/
+
+# Run logs
+run-logs/
+logs/
+*.run.json
+
+# Editor / OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
